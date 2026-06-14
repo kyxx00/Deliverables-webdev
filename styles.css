@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #0d0d0d;
+  background-image: radial-gradient(circle at 85% 85%, rgba(230, 57, 70, 0.12), transparent 55%);
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: 600px;
+  background-attachment: fixed;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* navigatie bovenin */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 2px solid #e63946;
+}
+
+.nav-links a,
+.nav-contact a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin-right: 25px;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:last-child {
+  margin-right: 0;
+}
+
+.nav-links a:hover,
+.nav-contact a:hover {
+  color: #e63946;
+}
+
+/* intro stuk met naam */
+.intro,
+.about {
+  padding: 0 40px;
+  max-width: 800px;
+}
+
+.intro {
+  padding-top: 70px;
+}
+
+.intro h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.intro h2 {
+  font-size: 18px;
+  color: #cccccc;
+  font-weight: normal;
+}
+
+/* tekst over mezelf + knoppen */
+.about {
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
+.about p {
+  font-size: 15px;
+  color: #b0b0b0;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-red {
+  background-color: #e63946;
+  color: #ffffff;
+}
+
+.btn-red:hover {
+  background-color: #ff4d5a;
+  box-shadow: 0 0 15px rgba(230, 57, 70, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-grey {
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+}
+
+.btn-grey:hover {
+  background-color: #3a3a3a;
+  transform: translateY(-2px);
+}
+
+/* projecten */
+.projects {
+  position: relative;
+  padding: 20px 40px 70px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.project-card {
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(230, 57, 70, 0.25);
+}
+
+.project-card h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.project-card .tech {
+  color: #e63946;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.project-btn {
+  width: 100%;
+}
+
+/* bloem afbeelding, scrollt mee met de projecten sectie */
+.bloem-afbeelding {
+  position: absolute;
+  bottom: 0px;
+  right: 0;
+  width: 450px;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+/* footer onderaan */
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 2px solid #e63946;
+  color: #888888;
+  font-size: 13px;
+}
+
+/* aanpassingen voor telefoon */
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 20px;
+    text-align: center;
+  }
+
+  .intro,
+  .about {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .intro {
+    padding-top: 40px;
+  }
+
+  .intro h1 {
+    font-size: 26px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .projects {
+    padding: 20px 20px 40px;
+    justify-content: center;
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .bloem-afbeelding {
+    display: none;
+  }
+}
